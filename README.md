@@ -24,13 +24,29 @@ Instead of matching keywords, Korca models a team's expertise as a Neo4j knowled
 
 ---
 
+## <img src="img/karto-fav.svg" width="24"> Karto
+
+[karto.im](https://karto.im)
+
+An MCP proxy that turns results from multiple tools into a single context graph an AI agent can query.
+
+Karto builds a graph for each session, linking records across MCP servers only when identifiers match exactly. When the agent asks *“How are these records connected?”* it gets a path through the graph. Every step cites the tool call it came from, so you can verify the answer after the chat ends.
+
+- 💻 [Source](https://github.com/alterminder/karto) — open source, Apache 2.0
+- ▶️ [Watch an incident replay](https://karto.im/scenarios)
+
+**Stack:** Python · FastMCP · Relate
+
+---
+
 ## <img src="img/kross-fav.svg" width="24"> Kross
+
+[kross.im](https://kross.im)
 
 A negotiation simulator for humanitarian negotiators. Trainees practise against an AI counterpart (a checkpoint commander, a camp authority, a police chief) and get evidence-based feedback on every turn.
 
 The model only describes; code decides. An LLM labels what the trainee said (every label must quote their words or it's dropped) and plays the counterpart, while plain rules move the hidden dials (trust, rigidity, hostility) and decide the outcome. Every change is logged with its reason, so a trainer can always see *why* the counterpart softened or walked away.
 
-- 🎮 [Try it](https://kross.im)
 - 💻 [Source](https://github.com/alterminder/kross) — open source, Apache 2.0
 - 🏁 Started at the ICRC challenge, Swiss {ai} Weeks Geneva Hackathon (Sept 2026)
 
