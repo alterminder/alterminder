@@ -10,7 +10,7 @@ I build agent systems that reason over knowledge graphs, and the infrastructure 
 
 ---
 
-## <img src="img/korca-fav.png" width="24"> Korca
+## <sub><img src="img/korca-fav.png" width="24"></sub> Korca
 
 A support-ticket triage agent that answers one question support teams ask dozens of times a day: *who should handle this?*
 
@@ -24,7 +24,7 @@ Instead of matching keywords, Korca models a team's expertise as a Neo4j knowled
 
 ---
 
-## <img src="img/karto-fav.svg" width="24"> Karto
+## <sub><img src="img/karto-fav.svg" width="24"></sub> Karto
 
 [karto.im](https://karto.im)
 
@@ -39,7 +39,7 @@ Karto builds a graph for each session, linking records across MCP servers only w
 
 ---
 
-## <img src="img/kross-fav.svg" width="24"> Kross
+## <sub><img src="img/kross-fav.svg" width="24"></sub> Kross
 
 [kross.im](https://kross.im)
 
