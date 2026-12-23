@@ -10,6 +10,22 @@ I build agent systems that reason over knowledge graphs, and the infrastructure 
 
 ---
 
+## <sub><img src="img/karto-fav.svg" width="24"></sub> Karto
+
+[karto.im](https://karto.im)
+
+An MCP proxy that turns results from multiple tools into a single context graph an AI agent can query.
+
+Karto builds a graph for each session, linking records across MCP servers only when identifiers match exactly. When the agent asks *“How are these records connected?”* it gets a path through the graph. Every step cites the tool call it came from, so you can verify the answer after the chat ends.
+
+- 💻 [Source](https://github.com/alterminder/karto) — open source, Apache 2.0
+- ▶️ [Watch an incident replay](https://karto.im/scenarios)
+- 🥉 3rd place, [Relate by Neo4j Hackathon 2026](https://neo4j.com/blog/graph-database/announcing-the-winners-of-the-relate-hackathon-2026/)
+
+**Stack:** Python · FastMCP · Relate
+
+---
+
 ## <sub><img src="img/korca-fav.png" width="24"></sub> Korca
 
 A support-ticket triage agent that answers one question support teams ask dozens of times a day: *who should handle this?*
@@ -21,21 +37,6 @@ Instead of matching keywords, Korca models a team's expertise as a Neo4j knowled
 - 🥉 3rd of 40+ projects, Neo4j Aura Agent Hackathon
 
 **Stack:** Neo4j Aura · Aura Agent · FastAPI · Celery · Gemini embeddings · React
-
----
-
-## <sub><img src="img/karto-fav.svg" width="24"></sub> Karto
-
-[karto.im](https://karto.im)
-
-An MCP proxy that turns results from multiple tools into a single context graph an AI agent can query.
-
-Karto builds a graph for each session, linking records across MCP servers only when identifiers match exactly. When the agent asks *“How are these records connected?”* it gets a path through the graph. Every step cites the tool call it came from, so you can verify the answer after the chat ends.
-
-- 💻 [Source](https://github.com/alterminder/karto) — open source, Apache 2.0
-- ▶️ [Watch an incident replay](https://karto.im/scenarios)
-
-**Stack:** Python · FastMCP · Relate
 
 ---
 
