@@ -20,7 +20,7 @@ Karto builds a graph for each session, linking records across MCP servers only w
 
 - 💻 [Source](https://github.com/alterminder/karto) — open source, Apache 2.0
 - ▶️ [Watch an incident replay](https://karto.im/scenarios)
-- 🥉 3rd place, [Relate by Neo4j Hackathon 2026](https://neo4j.com/blog/graph-database/announcing-the-winners-of-the-relate-hackathon-2026/)
+- 🥉 3rd of 700+ projects, [Relate by Neo4j Hackathon 2026](https://neo4j.com/blog/graph-database/announcing-the-winners-of-the-relate-hackathon-2026/)
 
 **Stack:** Python · FastMCP · Relate
 
@@ -59,12 +59,13 @@ The model only describes; code decides. An LLM labels what the trainee said (eve
 
 <img src="img/rck.jpg" align="right" width="320">
 
-A real Kubernetes cluster at home, where I run and break things before they reach production at work.
+A highly available Kubernetes cluster at home, where I run and break things before they reach production at work.
 
-- **Kubernetes** with Cilium (eBPF networking), Longhorn storage
-- **GitOps** end to end via ArgoCD
-- **Infisical** for secrets, **LiteLLM** proxy + Langfuse for LLM routing and observability
-- Self-hosted AI tooling, agent workloads, and whatever I'm currently testing
+- **Cluster:** 3 control planes and 3 workers on Proxmox, with Cilium (eBPF) and Longhorn
+- **GitOps:** ArgoCD, Kargo and Argo Rollouts, with Kyverno admission policies and Infisical for secrets
+- **AI coding platform:** tasks go from planning to a reviewed pull request, orchestrated by Temporal, with agents sandboxed in gVisor
+- **LLM gateway:** agentgateway in front of LiteLLM, with keys managed by [my own open-source operator](https://github.com/alterminder/litellm-virtualkey-operator)
+- **Observability:** Prometheus, Grafana, Loki and Tempo
 
 <br clear="right">
 
