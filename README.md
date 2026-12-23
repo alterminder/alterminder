@@ -1,12 +1,12 @@
 # Hi, I'm Denis
 
-Platform engineer working at the intersection of production infrastructure and applied AI.
+I'm a platform engineer who builds AI agents and the infrastructure that runs them.
 
-I build agent systems that reason over knowledge graphs, and the infrastructure that runs them.
+I care about agents you can trust: they run in locked-down sandboxes with only the access they need, show where an answer came from, and leave a trail you can check afterwards.
 
 **What I do**
-- Platform engineering: AWS, Kubernetes, GitOps, AIOps, internal developer platforms, CI/CD
-- Applied AI: agent systems, GraphRAG, knowledge graphs, LLM observability
+- **Platform engineering:** internal developer platforms, GitOps and AIOps on AWS and Kubernetes
+- **Applied AI:** agent systems, GraphRAG and LLM observability
 
 ---
 
